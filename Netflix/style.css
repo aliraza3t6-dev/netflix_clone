@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Martel Sans', sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.main {
+    background-image: url("assits/img/bg.jpg");
+    background-position: center center;
+    background-size: max(1200px, 100vw);
+    background-repeat: no-repeat;
+    height: 80vh;
+    position: relative;
+}
+
+.main .box {
+    height: 80vh;
+    width: 100%;
+    opacity: 0.44;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    margin: auto;
+    max-width: 60vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 62px;
+}
+
+nav img {
+    color: red;
+    width: 114px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.contant {
+    font-family: 'Martel Sans', sans-serif;
+    height: calc(100% - 60px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-direction: column;
+    position: relative;
+    gap: 23px;
+    padding: 30;
+
+
+}
+
+.contant> :nth-child(1) {
+    font-size: 56px;
+    font-weight: 900;
+    line-height: 70px;
+    text-align: center;
+}
+
+.contant> :nth-child(2) {
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.contant> :nth-child(3) {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.seprat {
+    height: 11px;
+    background-color: gray;
+}
+
+.btn {
+    background-color: white;
+    padding: 3px 8px;
+    font-weight: bold;
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+}
+
+.btn-red-sem {
+    background-color: red;
+    color: white;
+}
+
+.main input {
+    background-color: rgba(23, 23, 23, 0.2);
+    padding: 11px 47px;
+    font-size: 13px;
+    border-radius: 4px;
+    /* font-size: 13px; */
+}
+
+.submition-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+
+
+.trending {
+    justify-items: center;
+}
+
+
+.slider {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+    max-width: 170vh;
+    border-color: 3px solid black;
+
+
+}
+
+/* Hide scrollbar */
+.slider::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    position: relative;
+    min-width: 195px;
+    height: 295px;
+    flex: 0 0 auto;
+    transition: transform 0.3s ease;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: scale(1.1);
+    z-index: 2;
+}
+
+/* Ranking number */
+.rank {
+    position: absolute;
+    left: -10px;
+    bottom: -10px;
+    font-size: 80px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.2);
+    z-index: 1;
+}
+
+.reasons {
+    padding: 40px 20px;
+    background-color: #000;
+    color: #fff;
+    width: 83%;
+    margin-left: 118px;
+}
+
+.reasons h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Card Style */
+.reason-card {
+    position: relative;
+    padding: 25px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #1a1f4c, #2a0f2e);
+    min-height: 220px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.reason-card:hover {
+    transform: translateY(-8px);
+}
+
+.reason-card h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.reason-card p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* Icon bottom right */
+.icon {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    font-size: 40px;
+    opacity: 0.8;
+}
+
+.faq {
+    background: #000;
+    color: #fff;
+    padding: 40px 20px;
+}
+
+.faq h2 {
+    margin-bottom: 20px;
+}
+
+.faq-item {
+    margin-bottom: 10px;
+}
+
+.faq-question {
+    width: 100%;
+    background: #2d2d2d;
+    color: #fff;
+    border: none;
+    padding: 20px;
+    font-size: 18px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.faq-question:hover {
+    background: #414141;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    background: #2d2d2d;
+    transition: max-height 0.3s ease;
+    padding: 0 20px;
+}
+
+.faq-answer p {
+    margin: 15px 0;
+}
